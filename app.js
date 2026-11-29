@@ -208,7 +208,7 @@ document.addEventListener('dragstart', e => {
 
   function srcFor(ep) {
     const r = ep.roman;
-    const v = r === 'IX' ? '?v=4' : '?v=1';
+    const v = r === 'IX' ? '?v=4' : (r === 'X' ? '?v=2' : '?v=1');
     return currentMode === 'vFull'
       ? `carnival/videos/carnival_${r}_9x16_full.mp4${v}`
       : `carnival/videos/carnival_${r}_square.mp4${v}`;
