@@ -3,11 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0a0a0d" />
+  <meta name="robots" content="index, follow, max-video-preview:-1, max-image-preview:large" />
   <link rel="canonical" href="https://quietprotest.org/carnival/" />
-  <title>CARNIVAL — Screening Room</title>
-  <meta name="author" content="yerma woods" />
-  <meta name="copyright" content="© 2026 yerma woods" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>CARNIVAL — Screening Room | Yerma Woods</title>
+  <meta name="author" content="Yerma Woods" />
+  <meta name="copyright" content="© 2026 Yerma Woods" />
   <meta name="description" id="metaDescription" content="CARNIVAL (Episodes I–X) by Yerma Woods — standalone music-first hollow-line chiaroscuro neon animation series spanning dark brass, midnight fairground noir, and Detroit winter." />
   <meta name="keywords" content="Yerma Woods, Carnival, hollow-line animation, chiaroscuro animation, music-first animation, independent animation, Detroit winter" />
   <meta property="og:site_name" content="Yerma Woods — Screening Room" />
@@ -15,11 +17,14 @@
   <meta property="og:description" id="ogDescription" content="CARNIVAL (Episodes I–X) by Yerma Woods — standalone music-first hollow-line chiaroscuro neon animation series." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://quietprotest.org/carnival/" />
-  <meta property="og:image" id="ogImage" content="https://quietprotest.org/carnival/posters/sq_I.jpg" />
+  <meta property="og:image" id="ogImage" content="https://quietprotest.org/carnival/posters/og_carnival_1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="CARNIVAL — hollow-line chiaroscuro neon animation series by Yerma Woods" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" id="twTitle" content="CARNIVAL — Screening Room | Yerma Woods" />
   <meta name="twitter:description" id="twDescription" content="CARNIVAL (Episodes I–X) by Yerma Woods — standalone music-first hollow-line chiaroscuro neon animation series." />
-  <meta name="twitter:image" id="twImage" content="https://quietprotest.org/carnival/posters/sq_I.jpg" />
+  <meta name="twitter:image" id="twImage" content="https://quietprotest.org/carnival/posters/og_carnival_1200x630.jpg" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -454,6 +459,8 @@
     <footer>
       <button class="format-switch-link" id="btnFooterFormat" type="button">switch to 1:1 square</button>
       <span aria-hidden="true">&nbsp;&middot;&nbsp;</span>
+      <a class="format-switch-link" href="/#watch" style="text-decoration:none;">storybook archive</a>
+      <span aria-hidden="true">&nbsp;&middot;&nbsp;</span>
       <span>&copy; 2026 yerma woods</span>
     </footer>
   </main>
@@ -569,9 +576,16 @@
         mainPlayer.play().catch(() => { revealPlayer(); });
       }
 
-      const fullTitle = `${ep.title} — CARNIVAL`;
-      const fullDesc = `${ep.title} by yerma woods: ${ep.sub}.`;
-      const absPoster = `https://quietprotest.org/carnival/posters/sq_${ep.roman}.jpg`;
+      const isSpecificEp = autoplay || resumeTime !== null || Boolean(hashRoman);
+      const fullTitle = isSpecificEp
+        ? `${ep.title} — CARNIVAL | Yerma Woods`
+        : "CARNIVAL — Screening Room | Yerma Woods";
+      const fullDesc = isSpecificEp
+        ? `${ep.title} by Yerma Woods: ${ep.sub}.`
+        : "CARNIVAL (Episodes I–X) by Yerma Woods — standalone music-first hollow-line chiaroscuro neon animation series spanning dark brass, midnight fairground noir, and Detroit winter.";
+      const absPoster = (ep.roman === "I" && !isSpecificEp)
+        ? "https://quietprotest.org/carnival/posters/og_carnival_1200x630.jpg"
+        : `https://quietprotest.org/carnival/posters/sq_${ep.roman}.jpg`;
       document.title = fullTitle;
       if (metaDescEl) metaDescEl.setAttribute("content", fullDesc);
       if (ogTitleEl) ogTitleEl.setAttribute("content", fullTitle);
