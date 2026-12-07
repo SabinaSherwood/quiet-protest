@@ -3,7 +3,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://quietprotest.org/carnival/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <video:video>
@@ -21,13 +21,13 @@
       <video:description>Fairgrounds Ferris Wheel, Concession Midway and Jazz Bandstand — sparse hollow-line chiaroscuro neon animation by Yerma Woods.</video:description>
       <video:content_loc>https://quietprotest.org/carnival/videos/carnival_II_9x16_full.mp4</video:content_loc>
       <video:duration>60</video:duration>
-      <video:publication_date>2026-11-25</video:publication_date>
+      <video:publication_date>2026-12-07</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://quietprotest.org/carnival/posters/sq_III.jpg</video:thumbnail_loc>
       <video:title>CARNIVAL III — Yerma Woods</video:title>
-      <video:description>Open Window Bridge, Horse Viewer Turn and Swirling Autumn Leaves — sparse hollow-line chiaroscuro neon animation by Yerma Woods.</video:description>
+      <video:description>Open Window Bridge, Horse Viewer Turn, Swirling Autumn Leaves and Turkeys — sparse hollow-line chiaroscuro neon animation by Yerma Woods.</video:description>
       <video:content_loc>https://quietprotest.org/carnival/videos/carnival_III_9x16_full.mp4</video:content_loc>
       <video:duration>60</video:duration>
       <video:publication_date>2026-11-25</video:publication_date>
@@ -36,7 +36,7 @@
     <video:video>
       <video:thumbnail_loc>https://quietprotest.org/carnival/posters/sq_IV.jpg</video:thumbnail_loc>
       <video:title>CARNIVAL IV — Yerma Woods</video:title>
-      <video:description>Foil-Tray Steam, TV Confetti Shower and Autumn-to-Snow Drift — sparse hollow-line chiaroscuro neon animation by Yerma Woods.</video:description>
+      <video:description>Turkeys and Leaves, Single Cornucopia, TV Confetti, Early Snow and Black Friday Cart — sparse hollow-line chiaroscuro neon animation by Yerma Woods.</video:description>
       <video:content_loc>https://quietprotest.org/carnival/videos/carnival_IV_9x16_full.mp4</video:content_loc>
       <video:duration>60</video:duration>
       <video:publication_date>2026-11-25</video:publication_date>
@@ -48,16 +48,16 @@
       <video:description>Inverted Spinning Christmas Tree, Rooftop Santa and Stoplight — sparse hollow-line chiaroscuro neon animation by Yerma Woods.</video:description>
       <video:content_loc>https://quietprotest.org/carnival/videos/carnival_V_9x16_full.mp4</video:content_loc>
       <video:duration>60</video:duration>
-      <video:publication_date>2026-11-25</video:publication_date>
+      <video:publication_date>2026-12-07</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://quietprotest.org/carnival/posters/sq_VI.jpg</video:thumbnail_loc>
       <video:title>CARNIVAL VI — Yerma Woods</video:title>
-      <video:description>Whispered Frame Shutter Slam, Holiday Bonfire Aftermath and Mary's Walk-Out — sparse hollow-line chiaroscuro neon animation by Yerma Woods.</video:description>
+      <video:description>Whispered Frame Shutter Slam, Holiday Aftermath and Mary's Walk-Out — sparse hollow-line chiaroscuro neon animation by Yerma Woods.</video:description>
       <video:content_loc>https://quietprotest.org/carnival/videos/carnival_VI_9x16_full.mp4</video:content_loc>
       <video:duration>60</video:duration>
-      <video:publication_date>2026-11-25</video:publication_date>
+      <video:publication_date>2026-12-07</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
@@ -66,7 +66,7 @@
       <video:description>Match Spark, Midnight 3D Merry-Go-Round and Empty Ghost Horse — sparse hollow-line chiaroscuro neon animation by Yerma Woods.</video:description>
       <video:content_loc>https://quietprotest.org/carnival/videos/carnival_VII_9x16_full.mp4</video:content_loc>
       <video:duration>60</video:duration>
-      <video:publication_date>2026-11-25</video:publication_date>
+      <video:publication_date>2026-12-07</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
@@ -75,7 +75,7 @@
       <video:description>Dual-Axis Spinning Teacups, Snowfall and Molten Ferris Wheel — sparse hollow-line chiaroscuro neon animation by Yerma Woods.</video:description>
       <video:content_loc>https://quietprotest.org/carnival/videos/carnival_VIII_9x16_full.mp4</video:content_loc>
       <video:duration>60</video:duration>
-      <video:publication_date>2026-11-25</video:publication_date>
+      <video:publication_date>2026-12-07</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
     <video:video>
@@ -96,10 +96,37 @@
       <video:publication_date>2026-11-29</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://quietprotest.org/carnival/posters/sq_WC_I.jpg</video:thumbnail_loc>
+      <video:title>WINTER CARNIVAL I — Yerma Woods</video:title>
+      <video:description>Woodlawn Ghost Walk, Sculpted Winter Roses and Woodward '87 El Camino Cruise — sparse hollow-line chiaroscuro neon animation by Yerma Woods.</video:description>
+      <video:content_loc>https://quietprotest.org/carnival/videos/carnival_WC_I_9x16_full.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-12-07</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://quietprotest.org/carnival/posters/sq_WC_II.jpg</video:thumbnail_loc>
+      <video:title>WINTER CARNIVAL II — Yerma Woods</video:title>
+      <video:description>Corktown Footwork Shuffle, Michigan Central Arches and Haunted Track-3 Train — sparse hollow-line chiaroscuro neon animation by Yerma Woods.</video:description>
+      <video:content_loc>https://quietprotest.org/carnival/videos/carnival_WC_II_9x16_full.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-12-07</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://quietprotest.org/carnival/posters/sq_WC_III.jpg</video:thumbnail_loc>
+      <video:title>WINTER CARNIVAL III — Yerma Woods</video:title>
+      <video:description>Belle Isle Snail-Shell Volutes, Snowy Berm and 5-Piece Alternate Motown Band — sparse hollow-line chiaroscuro neon animation by Yerma Woods.</video:description>
+      <video:content_loc>https://quietprotest.org/carnival/videos/carnival_WC_III_9x16_full.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+      <video:publication_date>2026-12-07</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://quietprotest.org/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

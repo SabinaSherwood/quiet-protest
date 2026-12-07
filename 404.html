@@ -53,7 +53,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=7">
+  <link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body class="carnival-mode-9x16">
   <canvas id="fireflyCanvas" aria-hidden="true"></canvas>
@@ -69,7 +69,7 @@
   </header>
 
   <main id="top">
-    <!-- 1. Featured Marquee: CARNIVAL (Episodes I – X) -->
+    <!-- 1. Featured Marquee: CARNIVAL (Episodes I – X & Winter Carnival I – III) -->
     <section id="carnival" class="carnival-showcase" aria-label="Carnival Screening Room">
       <div class="carnival-header">
         <h1 class="carnival-h1">CARNIVAL</h1>
@@ -110,6 +110,17 @@
 
       <div class="carnival-section-label">Episodes I – X</div>
       <div class="carnival-episode-grid" id="carnivalEpisodeGrid"></div>
+
+      <div class="carnival-trilogy-divider" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <line x1="12" y1="3" x2="12" y2="21"/>
+          <line x1="4.2" y1="7.5" x2="19.8" y2="16.5"/>
+          <line x1="19.8" y1="7.5" x2="4.2" y2="16.5"/>
+          <circle cx="12" cy="12" r="2.4"/>
+        </svg>
+      </div>
+      <div class="carnival-section-label">Winter Carnival</div>
+      <div class="carnival-episode-grid carnival-winter-grid" id="carnivalWinterEpisodeGrid"></div>
     </section>
 
     <div class="archive-divider" aria-hidden="true">
@@ -187,6 +198,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=11"></script>
+  <script src="app.js?v=12"></script>
 </body>
 </html>

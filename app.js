@@ -178,22 +178,26 @@ document.addEventListener('dragstart', e => {
 // 1B. Featured Marquee: CARNIVAL Screening Room (9:16 Full Default + Discreet Bottom 1:1 Switch)
 (function initCarnivalTheater() {
   const CARNIVAL_EPISODES = [
-    { roman: 'I',    title: 'CARNIVAL I',    sub: 'Fresco Storm Sky, Candied Apples & Closing Candle Holdout' },
-    { roman: 'II',   title: 'CARNIVAL II',   sub: 'Fairgrounds Ferris Wheel, Concession Midway & Jazz Bandstand' },
-    { roman: 'III',  title: 'CARNIVAL III',  sub: 'Open Window Bridge, Horse Viewer Turn & Swirling Autumn Leaves' },
-    { roman: 'IV',   title: 'CARNIVAL IV',   sub: 'Foil-Tray Steam, TV Confetti Shower & Autumn-to-Snow Drift' },
-    { roman: 'V',    title: 'CARNIVAL V',    sub: 'Inverted Spinning Christmas Tree, Rooftop Santa & Stoplight' },
-    { roman: 'VI',   title: 'CARNIVAL VI',   sub: "Whispered Frame Shutter Slam, Holiday Aftermath & Mary's Walk-Out" },
-    { roman: 'VII',  title: 'CARNIVAL VII',  sub: 'Match Spark, Midnight 3D Merry-Go-Round & Empty Ghost Horse' },
-    { roman: 'VIII', title: 'CARNIVAL VIII', sub: 'Dual-Axis Spinning Teacups, Snowfall & Molten Ferris Wheel' },
-    { roman: 'IX',   title: 'CARNIVAL IX',   sub: 'Scary Red Funhouse Discovery, One-Way Cool Blue Reclamation & 1-Beat Glass Drop' },
-    { roman: 'X',    title: 'CARNIVAL X',    sub: 'Skate-Drop Transform, Detroit Winter Rink & Cracked-Ice Cliffhanger' }
+    { key: 'I',      roman: 'I',      title: 'CARNIVAL I',        sub: 'Fresco Storm Sky, Candied Apples & Closing Candle Holdout' },
+    { key: 'II',     roman: 'II',     title: 'CARNIVAL II',       sub: 'Fairgrounds Ferris Wheel, Concession Midway & Jazz Bandstand' },
+    { key: 'III',    roman: 'III',    title: 'CARNIVAL III',      sub: 'Open Window Bridge, Horse Viewer Turn, Swirling Autumn Leaves & Turkeys' },
+    { key: 'IV',     roman: 'IV',     title: 'CARNIVAL IV',       sub: 'Turkeys & Leaves, Single Cornucopia, TV Confetti, Early Snow & Black Friday Cart' },
+    { key: 'V',      roman: 'V',      title: 'CARNIVAL V',        sub: 'Inverted Spinning Christmas Tree, Rooftop Santa & Stoplight' },
+    { key: 'VI',     roman: 'VI',     title: 'CARNIVAL VI',       sub: "Whispered Frame Shutter Slam, Holiday Aftermath & Mary's Walk-Out" },
+    { key: 'VII',    roman: 'VII',    title: 'CARNIVAL VII',      sub: 'Match Spark, Midnight 3D Merry-Go-Round & Empty Ghost Horse' },
+    { key: 'VIII',   roman: 'VIII',   title: 'CARNIVAL VIII',     sub: 'Dual-Axis Spinning Teacups, Snowfall & Molten Ferris Wheel' },
+    { key: 'IX',     roman: 'IX',     title: 'CARNIVAL IX',       sub: 'Scary Red Funhouse Discovery, One-Way Cool Blue Reclamation & 1-Beat Glass Drop' },
+    { key: 'X',      roman: 'X',      title: 'CARNIVAL X',        sub: 'Skate-Drop Transform, Detroit Winter Rink & Cracked-Ice Cliffhanger' },
+    { key: 'WC_I',   roman: 'WC I',   hash: 'WC-I',   arc: 'winter', title: 'WINTER CARNIVAL I',   sub: "Woodlawn Ghost Walk, Sculpted Winter Roses & Woodward '87 El Camino Cruise" },
+    { key: 'WC_II',  roman: 'WC II',  hash: 'WC-II',  arc: 'winter', title: 'WINTER CARNIVAL II',  sub: 'Corktown Footwork Shuffle, Michigan Central Arches & Haunted Track-3 Train' },
+    { key: 'WC_III', roman: 'WC III', hash: 'WC-III', arc: 'winter', title: 'WINTER CARNIVAL III', sub: 'Belle Isle Snail-Shell Volutes, Snowy Berm & 5-Piece Alternate Motown Band' }
   ];
 
   const player = document.getElementById('carnivalPlayer');
   const stageTitle = document.getElementById('carnivalStageTitle');
   const theaterCard = document.getElementById('carnivalTheaterCard');
   const grid = document.getElementById('carnivalEpisodeGrid');
+  const winterGrid = document.getElementById('carnivalWinterEpisodeGrid');
   const btnFormat = document.getElementById('btnCarnivalFormat');
   const btnFooterFormat = document.getElementById('btnFooterCarnivalFormat');
   const s1Video = document.getElementById('mainVideo');
@@ -202,24 +206,27 @@ document.addEventListener('dragstart', e => {
   let currentIdx = 0;
   let currentMode = 'vFull'; // 'vFull' | 'sq'
 
-  const hashRoman = window.location.hash.replace('#', '').trim().toUpperCase();
-  const hashMatch = CARNIVAL_EPISODES.findIndex(ep => ep.roman === hashRoman);
+  const rawHash = window.location.hash.replace('#', '').trim().toUpperCase();
+  const normHash = rawHash
+    .replace(/^WC[-_ ]?1$/, 'WC-I')
+    .replace(/^WC[-_ ]?2$/, 'WC-II')
+    .replace(/^WC[-_ ]?3$/, 'WC-III')
+    .replace(/^WC_I$/, 'WC-I')
+    .replace(/^WC_II$/, 'WC-II')
+    .replace(/^WC_III$/, 'WC-III');
+  const hashMatch = CARNIVAL_EPISODES.findIndex(ep => (ep.hash || ep.roman) === normHash || ep.roman === normHash);
   if (hashMatch >= 0) currentIdx = hashMatch;
 
   function srcFor(ep) {
-    const r = ep.roman;
-    const v = r === 'IX' ? '?v=4' : (r === 'X' ? '?v=2' : '?v=1');
     return currentMode === 'vFull'
-      ? `carnival/videos/carnival_${r}_9x16_full.mp4${v}`
-      : `carnival/videos/carnival_${r}_square.mp4${v}`;
+      ? `carnival/videos/carnival_${ep.key}_9x16_full.mp4?v=18`
+      : `carnival/videos/carnival_${ep.key}_square.mp4?v=18`;
   }
 
   function posterFor(ep) {
-    const r = ep.roman;
-    const v = r === 'IX' ? '?v=4' : '?v=1';
     return currentMode === 'sq'
-      ? `carnival/posters/sq_${r}.jpg${v}`
-      : `carnival/posters/v_${r}.jpg${v}`;
+      ? `carnival/posters/sq_${ep.key}.jpg?v=18`
+      : `carnival/posters/v_${ep.key}.jpg?v=18`;
   }
 
   function updateFormatLabels() {
@@ -230,9 +237,11 @@ document.addEventListener('dragstart', e => {
 
   function renderGrid() {
     grid.innerHTML = '';
+    if (winterGrid) winterGrid.innerHTML = '';
     CARNIVAL_EPISODES.forEach((ep, idx) => {
       const card = document.createElement('article');
-      card.className = 'carnival-ep-card' + (idx === currentIdx ? ' current' : '');
+      card.className = 'carnival-ep-card' + (ep.arc === 'winter' ? ' winter-card' : '') + (idx === currentIdx ? ' current' : '');
+      card.dataset.idx = String(idx);
       card.dataset.description = ep.sub;
       card.setAttribute('aria-label', `${ep.title} — ${ep.sub}`);
       card.innerHTML = `
@@ -243,7 +252,11 @@ document.addEventListener('dragstart', e => {
         <div class="carnival-ep-name">${ep.title}</div>
       `;
       card.addEventListener('click', () => selectEpisode(idx, true));
-      grid.appendChild(card);
+      if (ep.arc === 'winter' && winterGrid) {
+        winterGrid.appendChild(card);
+      } else {
+        grid.appendChild(card);
+      }
     });
   }
 
@@ -290,8 +303,8 @@ document.addEventListener('dragstart', e => {
       player.play().catch(() => { revealPlayer(); });
     }
 
-    document.querySelectorAll('.carnival-ep-card').forEach((el, i) => {
-      el.classList.toggle('current', i === currentIdx);
+    document.querySelectorAll('.carnival-ep-card').forEach((el) => {
+      el.classList.toggle('current', Number(el.dataset.idx) === currentIdx);
     });
   }
 

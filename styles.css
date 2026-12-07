@@ -1049,6 +1049,49 @@ body.carnival-mode-9x16 .carnival-ep-thumb {
   margin-bottom: 2px;
 }
 
+.carnival-trilogy-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 48px auto 18px;
+  max-width: 420px;
+  color: rgba(142, 200, 255, 0.42);
+}
+
+.carnival-trilogy-divider::before,
+.carnival-trilogy-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(142, 200, 255, 0.28), transparent);
+}
+
+.carnival-winter-grid {
+  max-width: 740px;
+  margin: 0 auto;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+}
+
+.carnival-ep-card.winter-card {
+  border-color: rgba(142, 200, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(190, 224, 255, 0.22), 0 10px 28px rgba(0, 0, 0, 0.5);
+}
+
+.carnival-ep-card.winter-card:hover {
+  border-color: rgba(142, 200, 255, 0.42);
+}
+
+.carnival-ep-card.winter-card.current {
+  border-color: rgba(232, 184, 75, 0.72);
+  box-shadow: inset 0 1px 0 rgba(232, 184, 75, 0.38), 0 12px 32px rgba(0, 0, 0, 0.62);
+}
+
+.carnival-ep-card.winter-card .carnival-ep-badge {
+  border-color: rgba(142, 200, 255, 0.34);
+  color: #dceeff;
+}
+
 .archive-divider {
   max-width: 980px;
   margin: 18px auto 0;
