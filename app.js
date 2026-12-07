@@ -74,35 +74,45 @@ const EPISODES = [
     vertical: false,
     desc: 'Crunge’s Sharpie freezes at 3:15, Venus and Mercury both clear retrograde, the porch string-lights immediately short out in the November sleet, and Shelly’s single candle lights the dark.'
   },
-  {
+    {
     id: 'ep7',
     num: 'Episode 7',
     title: 'Purr Words',
     runtime: '1:00',
-    poster: 'assets/posters/ep7.jpg',
-    video1080: 'videos/1080p/ep7.mp4',
+    poster: 'assets/posters/ep7.jpg?v=2',
+    video1080: 'videos/1080p/ep7.mp4?v=2',
     vertical: false,
     desc: 'When Top-Hat Frog bolts steel divider bars across Barnaby’s park bench and calls it a proactive seating transition, Crunge decodes the purr words and Shelly’s candle melts straight through the laminated map.'
   },
-  {
+    {
     id: 'ep8',
     num: 'Episode 8',
     title: 'What Is in a Word?',
     runtime: '1:31',
-    poster: 'assets/posters/ep8.jpg',
-    video1080: 'videos/1080p/ep8.mp4',
+    poster: 'assets/posters/ep8.jpg?v=2',
+    video1080: 'videos/1080p/ep8.mp4?v=2',
     vertical: false,
     desc: 'When Top-Hat Frog turns a noon handshake into an exclusive rain-umbrella contract while Shelly’s candle drowns on the wet stone, Crunge plants his Mercy sign in the puddle and Barnaby chooses the flame over the receipt.'
   },
-  {
+    {
     id: 'ep9',
     num: 'Episode 9',
     title: 'The Dry Umbrella',
     runtime: '1:18',
-    poster: 'assets/posters/ep9.jpg',
-    video1080: 'videos/1080p/ep9.mp4',
+    poster: 'assets/posters/ep9.jpg?v=2',
+    video1080: 'videos/1080p/ep9.mp4?v=2',
     vertical: false,
     desc: 'After twelve storm-soaked hours wringing wool towels while the brass Storm Help eye clicks green for five seconds at 8:00 PM and shuts off, a theater spotlight snaps on at 9:00 AM over empty bleachers to present a spotless yellow umbrella.'
+  },
+  {
+    id: 'ep10',
+    num: 'Episode 10',
+    title: 'The Blank Signpost',
+    runtime: '1:38',
+    poster: 'assets/posters/ep10.jpg?v=1',
+    video1080: 'videos/1080p/ep10.mp4?v=1',
+    vertical: false,
+    desc: 'When Top-Hat Frog ropes off the park path, points Barnaby’s heavy quilt handcart down blank cedar signposts toward a shuttered cottage chalk box marked DROP ZONE, Crunge spots the pond duckweed on Frog’s boots and writes HERE.'
   },
   {
     id: 'ep0-reel',
